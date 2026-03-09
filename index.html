@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music — lcd</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="app-shell">
+
+
+  <header class="header">
+
+    <a href="#" class="logo">
+      <div class="logo-icon">
+        🎵
+
+      </div>
+      <span class="logo-text">lcd<span>Music</span></span>
+    </a>
+
+    <div class="search-bar">
+      <span class="search-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </span>
+      <input type="text" placeholder="Artistas, albums, canciones…" />
+    </div>
+
+    <div class="header-actions">
+      <button class="btn-icon" title="Notifications">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      </button>
+      <button class="btn-icon" title="Settings">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93l-1.41 1.41M4.93 4.93l1.41 1.41M19.07 19.07l-1.41-1.41M4.93 19.07l1.41-1.41M21 12h-2M5 12H3M12 21v-2M12 5V3"/></svg>
+      </button>
+      <div class="avatar">👤</div>
+    </div>
+
+  </header>
+
+  
+  <nav class="sidebar">
+
+    <span class="nav-section-label">Menu</span>
+
+    <a href="#" class="nav-link active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"></svg>
+      🏠 Inicio
+    </a>
+
+    <a href="#" class="nav-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h6l2 3H3z"/><path d="M3 6h18v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6z"/></svg>
+      Biblioteca
+    </a>
+
+    <a href="#" class="nav-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      Tienda
+    </a>
+
+    <a href="#" class="nav-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      Radio
+    </a>
+
+    <div class="sidebar-divider"></div>
+    <span class="nav-section-label">tus Playlists</span>
+
+    <div class="playlist-item">
+      <div class="playlist-thumb"> <img src="https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/5f/5d/79/5f5d7963-7abf-639e-b883-7f40c2219615/Jobfb019bfe-96f2-405e-a3ee-712c6d359587-160242546-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_309358539_1640274392-Time1702931786925.png/316x316bb.webp" alt="foto" style="width: 100%; height: 100%; object-fit: cover;"><div class="img"></div> </div>
+      <div class="playlist-info">
+        <div class="playlist-name">$AD BOYS 4 LIFE II</div>
+        <div class="playlist-tracks">17 canciones</div>
+      </div>
+    </div>
+
+    <div class="playlist-item">
+      <div class="playlist-thumb"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/8b/8e/ff8b8eec-796c-a7b5-def6-03b86859cadb/5026854155692.jpg/316x316bb.webp" alt="foto album" style="width:100%;height:100%;object-fit:cover;">"<div class="img"></div></div>
+      <div class="playlist-info">
+        <div class="playlist-name">EXTRADITABLESSD</div>
+        <div class="playlist-tracks">7 canciones</div>
+      </div>
+    </div>
+
+    <div class="playlist-item">
+      <div class="playlist-thumb"><img src="https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/0b/12/e1/0b12e114-3353-813b-f6b2-3ecb28c4f357/Job9b653e33-cbb9-4e1e-b86f-db874542fda1-163387658-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_316521296_1691675797-Time1708476047192.png/316x316bb.webp" alt="FERXXOCALIPSIS" ><div class="art-theme-5" style="width:100%;height:100%;"></div></div>
+      <div class="playlist-info">
+        <div class="playlist-name">FERXXOCALIPSIS</div>
+        <div class="playlist-tracks">10 canciones</div>
+      </div>
+    </div>
+
+    <div class="playlist-item">
+      <div class="playlist-thumb"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/18/df/e018df9b-e0e8-2a69-a2d0-0dc0bb5baf01/820200237644.jpg/316x316bb.webp" alt="dinastia"><div class="art-theme-7" style="width:100%;height:100%;"></div></div>
+      <div class="playlist-info">
+        <div class="playlist-name">DINASTIA (DELUXE)</div>
+        <div class="playlist-tracks">19 canciones</div>
+      </div>
+    </div>
+
+    <div class="sidebar-divider"></div>
+    <span class="nav-section-label">Generos</span>
+
+    <a href="#" class="nav-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+      Electronica
+    </a>
+
+    <a href="#" class="nav-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/></svg>
+      Hip-Hop
+    </a>
+
+    <a href="#" class="nav-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="5" height="13"/><rect x="10" y="3" width="5" height="18"/><rect x="17" y="12" width="5" height="9"/></svg>
+      Reggueton
+    </a>
+
+    <a href="#" class="nav-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="5" height="13"/><rect x="10" y="3" width="5" height="18"/><rect x="17" y="12" width="5" height="9"/></svg>
+      Trap
+    </a>
+
+  </nav>
+
+  
+  <main class="main-content">    
+    <section class="hero-banner fade-in">
+      <div class="hero-bg-art"></div>
+      <div class="hero-vinyl">
+        <div class="img-vinyl">
+    <img src="imagenes/vinilo_benito.jpg" class="vinyl-center">
+</div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-badge">
+         
+          recomendandados..
+        </div>
+        <h1 class="hero-title">Dtmf</h1>
+        <p class="hero-subtitle">Album de musica de <strong>Bad Bunny</strong> · 2025 · Reggueton / salsa / musica house / plena / bomba / jibaro</p>
+        <div class="hero-meta">
+          <span class="hero-meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            1 hora y 2 minutos 
+          </span>
+          <span class="hero-meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            17 Tracks
+          </span>
+          <span class="hero-meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            2.2 mil de millones de reproducciones
+          </span>
+        </div>
+        <div class="hero-actions">
+          <a href="#" class="btn-primary">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            suscribete ahora - $18.200
+          </a>
+          <a href="#" class="btn-secondary">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Preview
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="albums-section">
+      <div class="section-header fade-in fade-in-1">
+        <h2 class="section-title">nuevos lanzamientos <span></span></h2>
+        <a href="#" class="section-link">
+          ver todos
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="albums-grid">
+
+       
+        <div class="album-card fade-in fade-in-1">
+          <div class="album-art">
+            <div class="album-art-placeholder art-theme-1"> <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/e3/c6/95e3c6c7-6e33-7f5b-b730-7d74120f9c2f/199066266625.jpg/592x592bb.webp" alt="album arcangel"></div>
+            <div class="album-art-overlay">
+              <div class="play-btn-overlay">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-name">PAPI ARCA</div>
+            <div class="album-artist">Arcangel</div>
+            <div class="album-footer">
+              <span class="album-price">▶︎·|၊|။|||။|||။|||။ 1:12 h</span>
+              <div class="album-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="color:#2a2a2a">★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 2 -->
+        <div class="album-card fade-in fade-in-2">
+          <div class="album-art">
+            <div class="album-art-placeholder art-theme-2"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/6e/20/446e20b9-b60a-c4e5-e9be-4cec93d7c53d/5063687966040_cover.jpg/592x592bb.webp" alt=""></div>
+            <div class="album-art-overlay">
+              <div class="play-btn-overlay">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-name">POLVOS QUE NO SE OLVIDAN</div>
+            <div class="album-artist">Omart Courtz</div>
+            <div class="album-footer">
+              <span class="album-price">▶︎·|၊|။|||။|||။|||။ 1:45 h</span>
+              <div class="album-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 3 -->
+        <div class="album-card fade-in fade-in-3">
+          <div class="album-art">
+            <div class="album-art-placeholder art-theme-3"><img src="https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/56/0e/32/560e3230-01b8-3ab3-ade9-f9ee9ffd2ce7/Jobe2ade810-13ef-45af-99d4-e9c61c406ed9-178760243-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_349272314_1944449026-Time1730443527554.png/592x592bb.webp" alt="album de duki"></div>
+            <div class="album-art-overlay">
+              <div class="play-btn-overlay">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-name">AMERI</div>
+            <div class="album-artist">duki</div>
+            <div class="album-footer">
+              <span class="album-price">▶︎·|၊|။|||။|||။|||။ 2:30 h</span>
+              <div class="album-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="color:#2a2a2a">★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 4 -->
+        <div class="album-card fade-in fade-in-4">
+          <div class="album-art">
+            <div class="album-art-placeholder art-theme-6"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/56/95/86569528-140b-f67b-9678-5451cd42226b/199066715604.jpg/592x592bb.webp" alt="album de milo j"></div>
+            <div class="album-art-overlay">
+              <div class="play-btn-overlay">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-name">166 (DELUXE) retirada</div>
+            <div class="album-artist">Milo j</div>
+            <div class="album-footer">
+              <span class="album-price">▶︎·|၊|။|||။|||။|||။ 1:20 h</span>
+              <div class="album-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 5 -->
+        <div class="album-card fade-in fade-in-5">
+          <div class="album-art">
+            <div class="album-art-placeholder art-theme-5"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/78/78/4c/78784c77-fa42-8762-ed17-7199d9f0d630/17UMGIM81520.rgb.jpg/592x592bb.webp" alt="sencillo de J+ Balvin"></div>
+            <div class="album-art-overlay">
+              <div class="play-btn-overlay">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>  
+          <div class="album-info">
+            <div class="album-name">si tu novio te deja sola(feat.Bad Bunny)</div>
+            <div class="album-artist">J Balvin</div>
+            <div class="album-footer">
+              <span class="album-price">▶︎·|၊|။|||။|||။|||။ 4:03 min</span>
+              <div class="album-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="color:#2a2a2a">★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 6 -->
+        <div class="album-card fade-in fade-in-1">
+          <div class="album-art">
+            <div class="album-art-placeholder art-theme-7"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/28/ff/cf28ffde-1bc9-ccdd-4f0d-8cc9503c15be/884977393293_Cover.jpg/592x592bb.webp" alt="albumde tony dize"></div>
+            <div class="album-art-overlay">
+              <div class="play-btn-overlay">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-name">la melodia de la calle[Update]</div>
+            <div class="album-artist">tony dize</div>
+            <div class="album-footer">
+              <span class="album-price">▶︎·|၊|။|||။|||။|||။ 50 min</span>
+              <div class="album-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="color:#2a2a2a">★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 7 -->
+        <div class="album-card fade-in fade-in-2">
+          <div class="album-art">
+            <div class="album-art-placeholder art-theme-8"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c1/1f/d0/c11fd01b-10fa-7383-3ade-3f4a321a7a50/792278023064_art.jpg/592x592bb.webp" alt="album de luigi"></div>
+            <div class="album-art-overlay">
+              <div class="play-btn-overlay">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-name">El patan</div>
+            <div class="album-artist">luigi 21 plus</div>
+            <div class="album-footer">
+              <span class="album-price">▶︎·|၊|။|||။|||။|||။ 1:06 h</span>
+              <div class="album-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 8 -->
+        <div class="album-card fade-in fade-in-3">
+          <div class="album-art">
+            <div class="album-art-placeholder art-theme-4"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/65/53/90/65539053-b3a8-5dbe-b039-ebf86f7624bd/0.jpg/592x592bb.webp" alt="album cosculluela"></div>
+            <div class="album-art-overlay">
+              <div class="play-btn-overlay">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-name">Blanco Perla</div>
+            <div class="album-artist">Cosculluela</div>
+            <div class="album-footer">
+              <span class="album-price">▶︎·|၊|။|||။|||။|||။ 56 min</span>
+              <div class="album-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="color:#2a2a2a">★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 9 -->
+        <div class="album-card fade-in fade-in-4">
+          <div class="album-art">
+            <div class="album-art-placeholder art-theme-2" style="background: linear-gradient(135deg,#0a1a30,#1a3a6a,#0a2a5a);"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/51/9b/2f/519b2fde-27d5-0220-50a8-d9f56f1781e6/193483877204.jpg/592x592bb.webp" alt="album luigi"></div>
+            <div class="album-art-overlay">
+              <div class="play-btn-overlay">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-name">#Tbt</div>
+            <div class="album-artist">luigi 21 plus</div>
+            <div class="album-footer">
+              <span class="album-price">▶︎·|၊|။|||။|||။|||။ 52 min</span>
+              <div class="album-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 10 -->
+        <div class="album-card fade-in fade-in-5">
+          <div class="album-art">
+            <div class="album-art-placeholder art-theme-6" style="background: linear-gradient(135deg,#1a1040,#3a2a8a,#2a1a6a);"><img src="https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/c0/fb/8a/c0fb8ae5-df9f-303a-d5f6-509426bda11d/Joba261dc7b-4039-4c7f-9093-26960f0a4aad-143978922-PreviewImage_preview_image_nonvideo_sdr-Time1675288840199.png/592x592bb.webp" alt="album meteora"></div>
+            <div class="album-art-overlay">
+              <div class="play-btn-overlay">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="album-info">
+            <div class="album-name">Meteora</div>
+            <div class="album-artist">LINKIN PARK</div>
+            <div class="album-footer">
+              <span class="album-price">▶︎·|၊|။|||။|||။|||။ 5:01 h</span>
+              <div class="album-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star" style="color:#2a2a2a">★</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="tracks-section">
+      <div class="section-header fade-in fade-in-1">
+        <h2 class="section-title">Top canciones vendidas <span></span></h2>
+        <a href="#" class="section-link">
+          ver todo
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="tracks-grid">
+
+        <!-- Track 1 -->
+        <div class="track-card fade-in fade-in-1">
+          <div class="track-art">
+            <div class="track-art-placeholder art-theme-v1"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/e3/13/71e31341-de72-c0a3-64c8-644788759d55/a87caa1a-e463-4119-8bf3-8efb5ba18e70.jpg/316x316bb.webp" alt="top 1" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="track-rank">#01</div>
+            <div class="track-trending">Top 1</div>
+            <div class="track-art-overlay">
+              <div class="track-play-btn">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="track-info">
+            <div class="track-title">las muñequitas</div>
+            <div class="track-artist">Mr Plata · El Americano 4KT</div>
+            <div class="track-stats">
+              <span class="track-plays">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                2.1M
+              </span>
+              <span class="track-price">$1.29</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Track 2 -->
+        <div class="track-card fade-in fade-in-2">
+          <div class="track-art">
+            <div class="track-art-placeholder art-theme-v2"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/cb/5d/7fcb5dbe-0cbe-fbb7-35fa-763332e5f4f0/5026854505350.jpg/316x316bb.webp" alt="top 2" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="track-rank">#02</div>
+            <div class="track-art-overlay">
+              <div class="track-play-btn">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="track-info">
+            <div class="track-title">GANAS</div>
+            <div class="track-artist">Kris R</div>
+            <div class="track-stats">
+              <span class="track-plays">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                1.8M
+              </span>
+              <span class="track-price">$1.29</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Track 3 -->
+        <div class="track-card fade-in fade-in-3">
+          <div class="track-art">
+            <div class="track-art-placeholder art-theme-v3"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/45/82/f0458283-370b-26e6-c592-a66df10ab07d/5021732661593.jpg/316x316bb.webp" alt="top 3" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="track-rank">#03</div>
+            <div class="track-trending">↑ subiendo</div>
+            <div class="track-art-overlay">
+              <div class="track-play-btn">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="track-info">
+            <div class="track-title">La Plena(W SOUND 08)</div>
+            <div class="track-artist">W SOUND</div>
+            <div class="track-stats">
+              <span class="track-plays">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                1.4M
+              </span>
+              <span class="track-price">$0.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Track 4 -->
+        <div class="track-card fade-in fade-in-4">
+          <div class="track-art">
+            <div class="track-art-placeholder art-theme-v4"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/3e/1e/7e3e1e1f-cdfb-3b23-f84b-58f375767288/5021732365491.jpg/316x316bb.webp" alt="blessd" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="track-rank">#04</div>
+            <div class="track-art-overlay">
+              <div class="track-play-btn">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="track-info">
+            <div class="track-title">yogurcito</div>
+            <div class="track-artist">blessd</div>
+            <div class="track-stats">
+              <span class="track-plays">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                1.1M
+              </span>
+              <span class="track-price">$1.29</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Track 5 -->
+        <div class="track-card fade-in fade-in-1">
+          <div class="track-art">
+            <div class="track-art-placeholder art-theme-v1" style="background: linear-gradient(180deg,#200050 0%,#100030 50%,#050015 100%);"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/e6/e8/ace6e85b-3fcc-39f1-34ab-3c153810a859/5026854835235.jpg/316x316bb.webp" alt="Kris R" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="track-rank">#05</div>
+            <div class="track-trending">🔥 Top</div>
+            <div class="track-art-overlay">
+              <div class="track-play-btn">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="track-info">
+            <div class="track-title">pico y chao</div>
+            <div class="track-artist">W SOUND</div>
+            <div class="track-stats">
+              <span class="track-plays">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                980K
+              </span>
+              <span class="track-price">$1.29</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Track 6 -->
+        <div class="track-card fade-in fade-in-2">
+          <div class="track-art">
+            <div class="track-art-placeholder art-theme-v2" style="background: linear-gradient(180deg,#002040 0%,#003060 50%,#001020 100%);"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/0a/a3/510aa39f-7a41-b53c-70a0-6a0df60645bb/196872995978.jpg/316x316bb.webp" alt="fuerza" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="track-rank">#06</div>
+            <div class="track-art-overlay">
+              <div class="track-play-btn">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="track-info">
+            <div class="track-title">MALBORO ROJO</div>
+            <div class="track-artist">fuerza regida</div>
+            <div class="track-stats">
+              <span class="track-plays">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                876K
+              </span>
+              <span class="track-price">$0.99</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Track 7 -->
+        <div class="track-card fade-in fade-in-3">
+          <div class="track-art">
+            <div class="track-art-placeholder" style="background: linear-gradient(180deg,#1a1a00 0%,#3a3a00 50%,#0a0a00 100%);"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/28/bd/1828bd74-fc54-3363-3410-5105c0af18c2/075679911872.jpg/316x316bb.webp" alt="angry" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div class="track-rank">#07</div>
+            <div class="track-trending">↑ subiendo</div>
+            <div class="track-art-overlay">
+              <div class="track-play-btn">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="track-info">
+            <div class="track-title">I Will Survive</div>
+            <div class="track-artist">Demi Lovato</div>
+            <div class="track-stats">
+              <span class="track-plays">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                754K
+              </span>
+              <span class="track-price">$1.29</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Track 8 -->
+        <div class="track-card fade-in fade-in-4">
+          <div class="track-art">
+            <div class="track-art-placeholder" style="background: linear-gradient(180deg,#002a1a 0%,#004a30 50%,#001a0a 100%);"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ad/41/74/ad4174db-3c24-5ab7-d454-af5bba63580a/10UMGIM27799.rgb.jpg/316x316bb.webp" alt="don omar" style="width: 100%; height: 100%; object-fit: cover;" ></div>
+            <div class="track-rank">#08</div>
+            <div class="track-art-overlay">
+              <div class="track-play-btn">
+                <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="track-info">
+            <div class="track-title">Good Looking</div>
+            <div class="track-artist">Don Omar</div>
+            <div class="track-stats">
+              <span class="track-plays">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                612K
+              </span>
+              <span class="track-price">$0.99</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    
+    <section class="artists-section">
+      <div class="section-header fade-in fade-in-1">
+        <h2 class="section-title">artistas recomendados <span></span></h2>
+        <a href="#" class="section-link">
+          ver  a todos los artistas
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+
+      <div class="artists-scroll fade-in fade-in-2">
+
+        <div class="artist-card">
+          <div class="artist-avatar">
+            <div class="artist-avatar-placeholder artist-theme-1"><img src="https://i.pinimg.com/1200x/93/0b/95/930b95ad107bc3c72fa0c36bbfcd2598.jpg" alt="bad Bunny" style="width: 100%; height: 100%; object-fit: cover;" ></div>
+          </div>
+          <div class="artist-name">Bad Bunny</div>
+          <div class="artist-followers">4.2M seguidores</div>
+        </div>
+
+        <div class="artist-card">
+          <div class="artist-avatar">
+            <div class="artist-avatar-placeholder artist-theme-2"><img src="https://i.pinimg.com/1200x/41/ce/d9/41ced9fc9f6534ea22322e5d4bd5ee5f.jpg" alt="traviesi scroto" style="width: 100%; height: 100%; object-fit: cover;" ></div>
+          </div>
+          <div class="artist-name">Travis Scott</div>
+          <div class="artist-followers">2.8M seguidores</div>
+        </div>
+
+        <div class="artist-card">
+          <div class="artist-avatar">
+            <div class="artist-avatar-placeholder artist-theme-3"><img src="https://i.pinimg.com/736x/2b/9a/3f/2b9a3f7741f5e0f315ae7372dea6a384.jpg" alt="HADES66" style="width: 100%; height: 100%; object-fit: cover;" ></div>
+          </div>
+          <div class="artist-name">HADES66</div>
+          <div class="artist-followers">1.9M seguidores</div>
+        </div>
+
+        <div class="artist-card">
+          <div class="artist-avatar">
+            <div class="artist-avatar-placeholder artist-theme-4"><img src="https://i.pinimg.com/736x/bb/cb/86/bbcb866c2097ff00481b459e601e50a0.jpg" alt="DRAKE" style="width: 100%; height: 100%; object-fit: cover;" ></div>
+          </div>
+          <div class="artist-name">DRAKE</div>
+          <div class="artist-followers">3.1M seguidores</div>
+        </div>
+
+        <div class="artist-card">
+          <div class="artist-avatar">
+            <div class="artist-avatar-placeholder artist-theme-5"><img src="https://i.pinimg.com/736x/1a/19/b7/1a19b7b8e6506ff4ae46bec3fac429e3.jpg" alt="Anuel AA" style="width: 100%; height: 100%; object-fit: cover;" ></div>
+          </div>
+          <div class="artist-name">Anuel AA</div>
+          <div class="artist-followers">5.4M seguidores</div>
+        </div>
+
+        <div class="artist-card">
+          <div class="artist-avatar">
+            <div class="artist-avatar-placeholder artist-theme-6"><img src="https://i.pinimg.com/736x/6b/d7/0c/6bd70c8c7b7aa618ff422eea1020bd2a.jpg" alt="W SOUND" style="width: 100%; height: 100%; object-fit: cover;" ></div>
+          </div>
+          <div class="artist-name">W SOUND</div>
+          <div class="artist-followers">890K seguidores</div>
+        </div>
+
+        <div class="artist-card">
+          <div class="artist-avatar">
+            <div class="artist-avatar-placeholder" style="background: linear-gradient(135deg,#002040,#004a8a);"><img src="https://i.pinimg.com/736x/d8/97/d6/d897d66e63f6fed5cc84456485382434.jpg" alt="Kannye West" style="width: 100%; height: 100%; object-fit: cover;" ></div>
+          </div>
+          <div class="artist-name">Kanye West</div>
+          <div class="artist-followers">7.7M seguidores</div>
+        </div>
+
+        <div class="artist-card">
+          <div class="artist-avatar">
+            <div class="artist-avatar-placeholder" style="background: linear-gradient(135deg,#200040,#5a007a);"><img src="https://i.pinimg.com/736x/81/e7/ae/81e7ae091a29c98378b20a0fe99fe4ec.jpg" alt="PESO PLUMA" style="width: 100%; height: 100%; object-fit: cover;" ></div>
+          </div>
+          <div class="artist-name">PESO PLUMA</div>
+          <div class="artist-followers">1.2M seguidores</div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="player-bar">
+
+    
+    <div class="now-playing">
+      <div class="now-playing-art">
+        <div class="now-playing-art-placeholder art-theme-v1" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:22px;">🌌</div>
+      </div>
+      <div class="now-playing-info">
+        <div class="now-playing-title">Solar Flare</div>
+        <div class="now-playing-artist">Aurora Sound Project</div>
+      </div>
+      <div class="now-playing-actions">
+        <button class="like-btn" title="Like">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    
+    <div class="player-controls">
+      <div class="controls-buttons">
+        <button class="ctrl-btn active" title="Shuffle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/></svg>
+        </button>
+        <button class="ctrl-btn" title="Previous">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
+        </button>
+        <button class="play-pause-btn" title="Play/Pause">
+          <svg viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+        </button>
+        <button class="ctrl-btn" title="Next">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+        </button>
+        <button class="ctrl-btn" title="Repeat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+        </button>
+      </div>
+
+      <div class="progress-container">
+        <span class="progress-time">1:47</span>
+        <div class="progress-track">
+          <div class="progress-fill"></div>
+        </div>
+        <span class="progress-time" style="text-align:right">4:52</span>
+      </div>
+    </div>
+
+    
+    <div class="player-extra">
+      <div class="volume-control">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+        <div class="volume-slider">
+          <div class="volume-fill"></div>
+        </div>
+      </div>
+
+      <button class="player-extra-btn" title="Queue">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+      </button>
+
+      <button class="player-extra-btn" title="Fullscreen">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+      </button>
+
+      <a href="#" class="buy-now-pill">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        Buy Album
+      </a>
+    </div>
+
+  </footer>
+
+</div>
+
+</body>
+</html>
